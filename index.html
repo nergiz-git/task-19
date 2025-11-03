@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // task 1
+      // let bookPrice = 750;
+      // let bookAmount = 14;
+      // let totalAmount = bookPrice * bookAmount;
+      // console.log(totalAmount);
+
+      // task 2
+      // let kmhSpeed = 75;
+      // let msSpeed = kmhSpeed / 3.6;
+      // console.log(msSpeed);
+
+      // task 3
+      // let birthdate = prompt("Doğum tarixinizi daxil edin:(YYYY-MM-DD)");
+      // let birth = new Date(birthdate);
+      // let today = new Date();
+      // let differenceMs = today - birth;
+      // let differenceDays = Math.floor(differenceMs / (1000 * 60 * 60 *24));
+      // console.log(differenceDays);
+
+      // task 4
+      // let num = 10;
+      // let a = num ** 5;
+      // let b = num % 3;
+      // console.log("5-ci dərəcədən qüvvəti:", a);
+      // console.log("3-ə bölünmədən qalıq:", b);
+
+      // task 5
+      // let firstName = "Nergiz";
+      // let lastName = "Mehdiyeva";
+      // console.log("Sizi adiniz " + firstName + " " + lastName + ".Tanışlığımıza çox şadam!");
+      // console.log(`Sizin adınız ${firstName} ${lastName}.Tanışlığımıza çox şadam!`);
+
+      // task 6
+      // let firstName = "Nergiz";
+      // let lastName = "Mehdiyeva";
+      // console.log(`Sizi bir daha görməyimizə şadıq, ${firstName} ${lastName}`);
+
+      // task 7
+      // let fullName = "Murad Orucov";
+      // let noSpaces = fullName.replace(" ", "");
+      // console.log(noSpaces.length);
+
+      // task 8
+      // let fullName = prompt("Ad ve soyadınızı daxil edin:");
+      // let parts = fullName.split(" ");
+      // console.log(`${parts[0][0]} ${parts[1][0]}`);
+
+      // task 9
+      // let fullName = prompt("Ad ve soyadinizi daxil edin:");
+      // let parts = fullName.split(" ")
+      // console.log(`${parts[1]} ${parts[0]}`);
+
+      // task10
+      // let name = prompt("Adınızı daxil edin:");
+      // console.log(`Salam ${name}!`);
+
+      // task 11
+      // let a = +prompt("1-ci ədədi daxil edin");
+      // let b = +prompt("2-ci ədədi daxil edin");
+      // console.log("İki ədədin cəmi:", a + b);
+      // console.log("İki ədədin fərqi:", a - b);
+      // console.log("İki ədədin hasili:", a * b);
+      // console.log("İki ədədin qisməti:", a / b);
+
+      // task 12
+      // let a = 12345;
+      // let b = 98765;
+      // let result = a * b;
+      // let resultStr = result.toString();
+      // console.log(resultStr.charAt(6));
+
+      // task 13
+      // console.log("" + 1 + 0);        // 10
+      // console.log("" - 1 + 0);        // -1
+      //  console.log("true" - false);   // NaN
+      // console.log(6 / "3");           // 2
+      // console.log(4 + 5 + "px");      // 9px
+      // console.log("$" + 4 +5);        // $45
+      // console.log("4" - 2);           // 2
+      // console.log("4px" - 2 + "px");  // NaNpx
+      // console.log(7 / 0);             // Infinity
+      // console.log("-9" + 5);          // -95
+      // console.log("-9" - 5);          // -14
+      // console.log(null + 1);          // 1
+      // console.log(undefined + 1);     // NaN
+
+      // task 14
+      // let num = prompt("Dördreqemli ədəd daxil edin:");
+      // let parts = num.split("");
+      // let sum = Number(parts[0]) + Number(parts[1]) + Number(parts[2]) + Number(parts[3]);
+      // console.log(parts);
+
+      // task 15
+      // let fullName = prompt("Ad ve soyadınızı daxil edin:");
+      // let parts = fullName.split(" ");
+      // let ad = parts[0];
+      // let soyad = parts[1];
+      // console.log(`Salam ${ad}!`);
+
+      // task 16
+      // let price = prompt("Qiymeti daxil edin:(530.90)");
+      // let parts = price.split(".");
+      // let man = parts[0];
+      // let qep = parts[1];
+      // console.log(`${man} manat ${qep} qepik`);
+
+      // task 17
+      // let salary = +prompt("Emek haqqini daxil edin");
+      // let a = salary - (salary * 0.13);
+      // console.log(a);
+
+      // task 18
+      // let fullName = prompt("Soyad, ad ve ata adinizi daxil edin");
+      // let parts = fullName.split(" ");
+      // console.log(`${parts[0]} ${parts[1][0]}.${parts[2][0]}`);
+
+      // task19
+      // let value = 10;
+      // console.log(value === 10);
+      // console.log(value != 20);
+      // console.log(value - 10 === 0);
+      // console.log(value > 5 && value < 15);
+      // console.log(value % 10 === 0 && value < 20);
+
+      // task 20
+      // let age = +prompt("Yasinizi daxil edin");
+      // if (age > 18) {
+      //     alert("Access denied");
+
+      // } else {
+      //     alert("Access granted");
+
+      // }
+
+    // task 21
+    //   let numbers = prompt("Üç eded daxil edin");
+    //   let parts = numbers.split(" ").map(Number);
+    //   let a = parts[0];
+    //   let b = parts[1];
+    //   let c = parts[2];
+
+
+    //   if (a === b || b === c || a === c) {
+    //     console.log("Butun ededler ferqli olmalidir");
+    //   } else if ((a > b && a < c) || (a > c && a < b)) {
+    //     console.log(a);
+    //   } else if ((b > a && b < c) || (b > c && b < a)) {
+    //     console.log(b);
+    //   } else {
+    //     console.log(c);
+    //   }
+
+    // task 22
+    // let year = +prompt("Bir il daxil edin");
+    // if (year % 4 === 0) {
+    //     console.log("İl uzun ildir");
+        
+    // } else {
+    //     console.log("İl uzun il deyil");
+        
+    // }
+
+    // task 23
+    // let gender = prompt("Cinsinizi daxil edin:(M ve ya F formatinda)");
+    // if (gender === "M") {
+    //     console.log("Male");
+        
+    // } else {
+    //     console.log("Female");
+        
+    // }
+
+
+
+
+
+
+
+
+    </script>
+  </body>
+</html>
